@@ -1,6 +1,6 @@
 # Localizations
 
-A collection of localization projects, including movie subtitle translations and, potentially, game translations in the future.
+A collection of Ukrainian game localizations and movie subtitle translations.
 
 ---
 
@@ -15,9 +15,9 @@ A collection of localization projects, including movie subtitle translations and
 
 ## Про репозиторій
 
-Цей репозиторій містить проєкти з локалізації, зокрема переклади субтитрів до фільмів. У майбутньому тут також можуть з'явитися локалізації ігор або інших матеріалів.
+Цей репозиторій містить переклади субтитрів до фільмів і локалізації ігор.
 
-Усі переклади виконуються мною у вільний час як некомерційні проєкти. Фільм публікується лише після завершення перекладу на 100% — часткові версії не викладаються.
+Усі переклади виконуються мною у вільний час як некомерційні проєкти. Переклади публікуються лише після завершення на 100%.
 
 ---
 
@@ -27,6 +27,11 @@ A collection of localization projects, including movie subtitle translations and
 Localizations/
 ├── README.md
 ├── LICENSE
+├── games/
+│     └── <назва-гри>/
+│           ├── README.md              # інформація та встановлення
+│           ├── resources.assets       # файл перекладу для цієї гри
+│           └── screenshots/
 └── movies/
       └── <назва-фільму>/
             ├── README.md              # інформація про фільм, доступні мови
@@ -36,7 +41,7 @@ Localizations/
                   └── screenshots/
 ```
 
-Кожен проєкт перекладу зберігається у власній папці всередині `movies/`. Усередині — окрема підпапка для кожної мови перекладу (наприклад, `uk/`), що дозволяє додавати переклади іншими мовами в майбутньому, у тому числі від інших контриб'юторів.
+Ігри зберігаються в `games/`, кожна у власній папці з одним README українською. Проєкти перекладу фільмів зберігаються в `movies/`. Усередині — окрема підпапка для кожної мови перекладу (наприклад, `uk/`), що дозволяє додавати переклади іншими мовами в майбутньому, у тому числі від інших контриб'юторів.
 
 ### Правило іменування
 
@@ -50,8 +55,9 @@ Localizations/
 
 | Назва | Тип | Мова перекладу | Статус | Посилання |
 |---|---|---|---|---|
-| Dear Zachary: A Letter to a Son About His Father | Фільм (документальний) | 🇺🇦 Українська | ✅ Завершено | [Перейти](movies/dear-zachary-a-letter-to-a-son-about-his-father/) |
-| South Central | Фільм (художній) | 🇺🇦 Українська | ✅ Завершено | [Перейти](movies/south-central/) |
+| Дорогий Закарі: Лист синові про його батька | Фільм (документальний) | 🇺🇦 Українська | ✅ Завершено | [Перейти](movies/dear-zachary-a-letter-to-a-son-about-his-father/) |
+| Південний централ | Фільм (художній) | 🇺🇦 Українська | ✅ Завершено | [Перейти](movies/south-central/) |
+| Агата Крісті - Убивства за абеткою | Гра | 🇺🇦 Українська | ✅ Завершено | [Перейти](games/agatha-christie-the-abc-murders/) |
 
 Наразі триває робота над наступними перекладами. Вони з'являться в цій таблиці після завершення — часткові версії не публікуються.
 
@@ -72,7 +78,7 @@ Localizations/
 
 Це стосується лише текстів перекладу. Права на самі фільми, ігри та інші оригінальні матеріали належать їхнім правовласникам.
 
-> Локалізації ігор (якщо з'являться в майбутньому) можуть публікуватися на інших умовах, які будуть зазначені окремо для кожного такого проєкту — оскільки розповсюдження змінених файлів гри регулюється умовами використання самої гри, а не лише авторським правом на переклад.
+> Ліцензія для субтитрів не поширюється на ресурси ігор. Права на них належать відповідним правовласникам, а умови використання зазначаються в README кожної гри.
 
 ---
 
@@ -89,9 +95,9 @@ Localizations/
 
 ## About
 
-This repository contains localization projects, including movie subtitle translations. In the future, it may also include game localizations and other translation-related projects.
+This repository contains movie subtitle translations and game localizations.
 
-All translations are created in my free time as non-commercial projects. A translation is only published once it's 100% complete — partial versions are not released.
+All translations are created in my free time as non-commercial projects. Translations are only published once they are 100% complete.
 
 ---
 
@@ -101,6 +107,11 @@ All translations are created in my free time as non-commercial projects. A trans
 Localizations/
 ├── README.md
 ├── LICENSE
+├── games/
+│     └── <game-name>/
+│           ├── README.md              # information and installation
+│           ├── resources.assets       # translation file for this game
+│           └── screenshots/
 └── movies/
       └── <movie-name>/
             ├── README.md              # movie info, available languages
@@ -110,7 +121,7 @@ Localizations/
                   └── screenshots/
 ```
 
-Each translation project lives in its own folder under `movies/`. Inside, there's a separate subfolder per translated language (e.g. `uk/`), which leaves room for other languages to be added later, including by other contributors.
+Games live in `games/`, each in its own folder with a single Ukrainian README. Movie translation projects live in `movies/`. Inside, there's a separate subfolder per translated language (e.g. `uk/`), which leaves room for other languages to be added later, including by other contributors.
 
 ### Naming Convention
 
@@ -126,6 +137,7 @@ Reason: this format works identically across Windows/Linux/macOS, contains no sp
 |---|---|---|---|---|
 | Dear Zachary: A Letter to a Son About His Father | Movie (documentary) | 🇺🇦 Ukrainian | ✅ Complete | [Open](movies/dear-zachary-a-letter-to-a-son-about-his-father/) |
 | South Central | Movie (fiction) | 🇺🇦 Ukrainian | ✅ Complete | [Open](movies/south-central/) |
+| Agatha Christie: The ABC Murders | Game | 🇺🇦 Ukrainian | ✅ Complete | [Open](games/agatha-christie-the-abc-murders/) |
 
 Other translations are currently in progress. They will be added to this table once finished — partial versions aren't published.
 
@@ -146,7 +158,7 @@ Full license text: [LICENSE](LICENSE).
 
 This applies only to the translation text itself. Rights to the original movies, games, and other source material belong to their respective owners.
 
-> Game localizations (if added in the future) may be released under different terms, specified per project — since redistributing modified game files is governed by the game's own terms of use, not just copyright on the translation.
+> The subtitle license does not cover game assets. Their rights belong to the respective owners, and usage information is provided in each game's README.
 
 ---
 
